@@ -26,3 +26,8 @@ Google Colab
 
 ## Author
 Sahid Khan
+## Project Output
+
+### Weekly Activity Heatmap
+
+![GroupDNA Activity Heatmap](activity-heatmap.png)
